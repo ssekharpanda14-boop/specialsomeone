@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Date Invitation ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- PAGE 1 -->
+    <div class="page active" id="page1">
+
+        <h1>❤️ Hey Beautiful ❤️</h1>
+
+        <h2>Will you go on a date with me? 🥹</h2>
+
+        <div class="buttons">
+
+            <button id="yesBtn">YES ❤️</button>
+
+            <button id="noBtn">NO 😢</button>
+
+        </div>
+
+    </div>
+
+    <!-- PAGE 2 -->
+
+    <div class="page" id="page2">
+
+        <h2>Which day do you want to go on a date? ❤️</h2>
+
+        <input type="date" id="date">
+
+        <button class="next" onclick="nextPage(3)">Next ➜</button>
+
+    </div>
+
+    <!-- PAGE 3 -->
+
+    <div class="page" id="page3">
+
+        <h2>Where do you want to go? ❤️</h2>
+
+        <input type="text" placeholder="Your dream place">
+
+        <button class="next" onclick="nextPage(4)">Next ➜</button>
+
+    </div>
+
+    <!-- PAGE 4 -->
+
+    <div class="page" id="page4">
+
+        <h2>What do you like to enjoy together? ❤️</h2>
+
+        <textarea placeholder="Movies, Coffee, Long Drive..."></textarea>
+
+        <button class="next" onclick="nextPage(5)">Next ➜</button>
+
+    </div>
+
+    <!-- PAGE 5 -->
+
+    <div class="page" id="page5">
+
+        <h1>🎉 YAYYY!! 🎉</h1>
+
+        <h2>We're going on a Date ❤️🥰</h2>
+
+        <p>I can't wait to spend time with you 💖</p>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
